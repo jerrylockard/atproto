@@ -1135,8 +1135,8 @@ importers:
         specifier: workspace:^
         version: link:../lex-data
       cborg:
-        specifier: ^4.5.8
-        version: 4.5.8
+        specifier: ^7.0.0
+        version: 7.0.0
       tslib:
         specifier: ^2.8.1
         version: 2.8.1
@@ -6164,6 +6164,10 @@ packages:
 
   cborg@5.1.11:
     resolution: {integrity: sha512-oc6Pzg/gkTobxHZNgMmny+G99dOeBMbAmnGHcZWMKtolxZBIVwfi0Pj0khxEtNU8HMFdbT5sK0HmtgecDUPP0A==}
+    hasBin: true
+
+  cborg@7.0.0:
+    resolution: {integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==}
     hasBin: true
 
   chai@6.3.0:
@@ -13792,6 +13796,8 @@ snapshots:
   cborg@4.5.8: {}
 
   cborg@5.1.11: {}
+
+  cborg@7.0.0: {}
 
   chai@6.3.0: {}
 
